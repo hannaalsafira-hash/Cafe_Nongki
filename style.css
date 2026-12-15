@@ -110,6 +110,7 @@ header nav a {
   text-align: center !important;
   padding: 30px 20px 50px;
   max-width: 800px;
+  margin: auto;
 }
 
 .tentang h2 {
