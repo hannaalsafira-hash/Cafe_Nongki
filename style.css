@@ -107,13 +107,13 @@ header nav a {
 }
 
 .tentang {
-  text-align: center;
+  text-align: center !important;
   padding: 30px 20px 50px;
   max-width: 800px;
 }
 
 .tentang h2 {
-  text-align: center;
+  text-align: center !important;
   font-family: 'Poller One', cursive;
   color: #372121;
   font-size: 28px;
@@ -122,7 +122,7 @@ header nav a {
 }
 
 .tentang p {
-  text-align: center;
+  text-align: center !important;
   color: #61314a;
   line-height: 1.6;
 }
