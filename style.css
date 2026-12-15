@@ -113,16 +113,16 @@ header nav a {
 }
 
 .tentang h2 {
+  text-align: center;
   font-family: 'Poller One', cursive;
   color: #372121;
   font-size: 28px;
   font-weight: 400;
   margin-bottom: 10px;
-  text-align: center;
 }
 
 .tentang p {
+  text-align: center;
   color: #61314a;
   line-height: 1.6;
-  text-align: center;
 }
